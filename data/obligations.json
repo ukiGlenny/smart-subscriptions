@@ -1,0 +1,15 @@
+[
+  {"id":"2bdb8777-88cd-4cd7-b6b6-bcdf8de97fa4","title":"Netflix","amount":9.99,"currency":"USD","category":"subscription","next_payment_date":"2026-07-12","status":"active"},
+  {"id":"5d2a9cf3-ea40-45db-816d-f6df11bc45f9","title":"Yandex Plus","amount":399,"currency":"RUB","category":"subscription","next_payment_date":"2026-07-15","status":"active"},
+  {"id":"c7060505-ff1e-42c0-8fa8-56e24339df25","title":"Coursera","amount":49,"currency":"USD","category":"education","next_payment_date":"2026-07-22","status":"active"},
+  {"id":"ec569af2-091b-482b-9f23-0cf3ef01888a","title":"English lessons","amount":65,"currency":"EUR","category":"education","next_payment_date":"2026-08-03","status":"active"},
+  {"id":"eeed0fa3-e7bd-4e7d-9853-d452c8a44d25","title":"Electricity","amount":3200,"currency":"RUB","category":"utilities","next_payment_date":"2026-07-18","status":"active"},
+  {"id":"52d4f164-c8a9-4dc0-a716-b3cb6440fcfe","title":"Mobile plan","amount":750,"currency":"RUB","category":"utilities","next_payment_date":"2026-07-11","status":"active"},
+  {"id":"83fbd996-10ff-42b3-8b02-7141b07d488f","title":"Notion","amount":10,"currency":"USD","category":"productivity","next_payment_date":"2026-07-29","status":"active"},
+  {"id":"921580a5-55b9-47dd-9e20-9d31a085205d","title":"GitHub Copilot","amount":10,"currency":"USD","category":"productivity","next_payment_date":"2026-08-09","status":"active"},
+  {"id":"206d4569-2723-4767-8d12-5729339ba233","title":"AWS","amount":28.40,"currency":"USD","category":"cloud","next_payment_date":"2026-07-25","status":"active"},
+  {"id":"49b22279-9b10-4920-b840-43ab6df69b68","title":"Gym","amount":45,"currency":"EUR","category":"health","next_payment_date":"2026-07-14","status":"paused"},
+  {"id":"a7920f29-f316-458f-a9a6-8cacfa3f2e67","title":"Headspace","amount":12.99,"currency":"USD","category":"health","next_payment_date":"2026-08-15","status":"cancelled"},
+  {"id":"f298ea50-c405-4897-bac3-42be5d59fa35","title":"Domain renewal","amount":18,"currency":"EUR","category":"cloud","next_payment_date":"2026-10-01","status":"active"}
+]
+

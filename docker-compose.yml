@@ -1,0 +1,12 @@
+services:
+  agent:
+    build: .
+    env_file:
+      - .env
+    environment:
+      OBLIGATIONS_PATH: /app/data/obligations.json
+    ports:
+      - "8000:8000"
+    init: true
+    restart: unless-stopped
+
