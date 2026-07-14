@@ -11,7 +11,7 @@ logger = logging.getLogger("subscription_agent.react")
 
 
 class ReActTrace:
-    """Выводит инспектируемый трек действий без раскрытия скрытой цепочки рассуждений."""
+    """Выводит трек действий без раскрытия цепочки рассуждений."""
 
     def __init__(self) -> None:
         self._seen: set[str] = set()

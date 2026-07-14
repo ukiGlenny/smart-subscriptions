@@ -12,7 +12,7 @@ def build_tools(settings: Settings) -> list[StructuredTool]:
         status: str | None = None,
         category: str | None = None,
     ) -> list[dict[str, object]] | dict[str, str | bool]:
-        """Получить обязательства пользователя. Используйте фильтры по статусу/категории только по запросу."""
+        """Получить обязательства пользователя. Фильтры по статусу/категории только по запросу."""
         try:
             return get_obligations(
                 status=status,
